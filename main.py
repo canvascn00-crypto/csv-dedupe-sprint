@@ -1,4 +1,9 @@
-"""Write the Node CSV-dedupe program (main.mjs text) to /output/entry.txt."""
+"""Write the Node CSV-dedupe program (main.mjs text) to /output/entry.txt.
+
+The program: header once unchanged, exact duplicate data rows dropped
+keeping first occurrence and order, one trailing empty line ignored,
+CRLF normalized to LF, every output line newline-terminated.
+"""
 from pathlib import Path
 
 ENTRY = r'''import {readdirSync,readFileSync,writeFileSync,mkdirSync} from 'node:fs';

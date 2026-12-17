@@ -32,3 +32,6 @@ Pairwise: A2 vs B — A2 wins on correctness (16/16 vs 15/16) and speed; B only 
 
 ## Selected program (894 chars, in `main.py` → `/output/entry.txt`)
 See `main.py`; verified by running it twice (identical output), then running the emitted text as `main.mjs` against sample inputs byte-for-byte.
+
+## Review revision
+DeepSeek review asked for explicit mixed-CRLF assertions; re-verified byte-exact: `h\r\na\r\n\r\n`→`h\na\n`, `h\n\r\n`→`h\n`, two trailing empty lines keep one empty row, CRLF duplicates dedupe against LF rows. GLM acceptance PASS (simulated 6.7/10 discounted, expected top 10–25%, paid top 3 not guaranteed).
